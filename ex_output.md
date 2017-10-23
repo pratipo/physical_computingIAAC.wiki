@@ -59,9 +59,8 @@ x...x
 * “random led”: turn one of the leds on [randomly](https://www.arduino.cc/en/Reference/Random), turn it off, start again (5 leds, random sequence)
 
 * design and prototype a [led POV display](https://en.wikipedia.org/wiki/Persistence_of_vision), for now without sensors
-
- - display a static image
- - display an animation (a couple of frames)
+ ** display a static image
+ ** display an animation (a couple of frames)
 
 
 _Remember to [comment](http://arduino.cc/en/Reference/Comments) the code_.
