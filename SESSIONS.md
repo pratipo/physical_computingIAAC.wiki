@@ -8,5 +8,5 @@
 ### session 2
   * [fading](https://www.arduino.cc/en/Tutorial/Fading) [fade](https://www.arduino.cc/en/Tutorial/Fade)| analogWrite()
   * [buttons](https://www.arduino.cc/en/Tutorial/Button) | digitalRead()
-  * [flow control: conditionals] (https://www.arduino.cc/en/Reference/Else) | if-else
+  * [flow control: conditionals](https://www.arduino.cc/en/Reference/Else) | if-else
   * [pots and variable resistors](https://www.arduino.cc/en/Tutorial/Potentiometer) | analogRead()
